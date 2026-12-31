@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+chat-reports/
+chat-index-*.html
+*.lock
+patch*.json
+.DS_Store
