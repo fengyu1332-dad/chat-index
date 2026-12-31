@@ -1,8 +1,18 @@
+![Chat Index — Pick up where you left off](assets/cover.jpg)
+
 # Chat Index
 
 [中文](README.md) · [Sample HTML](examples/demo.html) · [MIT](LICENSE) · v2.2.0
 
 **Where did we leave off?** Run `$chat-index` in Codex to turn a long conversation into a clickable HTML report. Trace a decision back to its discussion, see what remains open and copy a prompt to pick up one task.
+
+## From the index to a resume prompt
+
+Watch the demo jump from the topic index to open tasks and expand the budget prompt. The recording uses a fictional exhibition in the Chinese interface.
+
+![Report walkthrough](assets/walkthrough.gif)
+
+[Overview](assets/overview.png) · [Expanded prompt](assets/prompt.png) · [Version notes](CHANGELOG.md)
 
 ## A two-minute example
 

@@ -1,3 +1,5 @@
+![Chat Index · 从上次停下的地方继续](assets/cover.jpg)
+
 # Chat Index · 聊天内容索引
 
 [English](README.en.md) · [示例报告](examples/demo.html) · [MIT](LICENSE) · v2.2.0
@@ -5,6 +7,14 @@
 **隔了两周，方案改了三次。上次到底定了什么，今天该从哪一步继续？**
 
 在 Codex 中输入 `$chat-index`。它把当前聊天中可读取的讨论整理成一份 HTML 报告。点击主题回看决定，滚到文末挑一项没做完的工作，复制提示词继续做。
+
+## 从主题索引到续做提示词
+
+下面用虚构的城市声音展演示。点击目录里的「未完成工作汇总」，展开 A001 的提示词，就能带着已确认的报价继续整理预算。
+
+![查看未完成工作并展开预算提示词](assets/walkthrough.gif)
+
+[概述截图](assets/overview.png) · [提示词截图](assets/prompt.png) · [版本说明](CHANGELOG.md)
 
 ## 看一眼报告
 
