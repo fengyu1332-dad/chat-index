@@ -1,0 +1,26 @@
+name: Publish Chat Index v2.2.0
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/release-2.2.0.yml']
+permissions:
+  contents: write
+jobs:
+  publish:
+    if: github.repository == 'fengyu1332-dad/chat-index'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -B -m unittest discover -s tests -v
+      - name: Build Windows archive
+        run: |
+          zip -X chat-index-windows-v2.2.zip install.cmd install.py chat-index/SKILL.md chat-index/agents/openai.yaml chat-index/scripts/report.py
+          unzip -t chat-index-windows-v2.2.zip
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create v2.2.0 chat-index-windows-v2.2.zip --target "$GITHUB_SHA" --title "Chat Index v2.2.0 · Resume unfinished work" --notes-file CHANGELOG.md
